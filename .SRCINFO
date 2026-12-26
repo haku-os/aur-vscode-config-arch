@@ -1,0 +1,17 @@
+pkgbase = vscode-config
+	pkgdesc = Sanitized VS Code config and seed-vscode-config CLI (Archetype A duo)
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/haku-os/aur-vscode-config
+	arch = any
+	license = MIT
+	depends = bash
+	depends = coreutils
+	optdepends = visual-studio-code-bin: instalación automática de extensiones con code
+	optdepends = python: utilidades auxiliares (merge_config.py)
+	optdepends = procps-ng: detección de VS Code en ejecución con pgrep
+	options = !debug
+	source = vscode-config-ca11793addaffd838083f879b82d4ec434ee8353.tar.gz::https://github.com/haku-os/aur-vscode-config/archive/ca11793addaffd838083f879b82d4ec434ee8353.tar.gz
+	sha256sums = 1ca90b9d68c3366e9be2b246d35175d893e141f5c5523f7d704849b530ac0766
+
+pkgname = vscode-config
