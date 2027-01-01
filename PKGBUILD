@@ -1,10 +1,10 @@
 pkgname=vscode-config
 pkgver=0.1.0
-pkgrel=1
+pkgrel=2
 _commit='ca11793addaffd838083f879b82d4ec434ee8353'
 pkgdesc='Sanitized VS Code config and seed-vscode-config CLI (Archetype A duo)'
 arch=('any')
-url='https://github.com/haku-os/aur-vscode-config'
+url='https://github.com/robert-flo/aur-vscode-config'
 license=('MIT')
 options=('!debug')
 depends=('bash' 'coreutils')

@@ -1,6 +1,6 @@
 # aur-vscode-config-arch
 
-Empaquetado Arch Linux (`PKGBUILD`) para el dúo **Arquetipo A** [`haku-os/aur-vscode-config`](https://github.com/haku-os/aur-vscode-config).
+Empaquetado Arch Linux (`PKGBUILD`) para el dúo **Arquetipo A** [`haku-os/aur-vscode-config`](https://github.com/robert-flo/aur-vscode-config).
 
 ## Contenido instalado
 
